@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment and secret files
+.env
+.env.*
+secrets.py
+config.local.py
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Camera calibration generated data
+charuco_images/
+debug_detected/
+camera_matrix.npy
+dist_coeffs.npy
+
+# Generated calibration/printing files
+charuco_board.png
+
+# Jupyter / test cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Build/package outputs
+build/
+dist/
+*.egg-info/
+
+# Large media files
+*.mp4
+*.mov
+*.avi

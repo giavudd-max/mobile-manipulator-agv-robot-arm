@@ -1,0 +1,4 @@
+numpy
+websockets
+pyserial
+opencv-contrib-python
